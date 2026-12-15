@@ -1,0 +1,22 @@
+{
+  "domain": "dominion_energy",
+  "name": "Dominion Energy (Unofficial)",
+  "codeowners": [
+    "@berniemur"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/berniemur/ha-dominion-energy",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/berniemur/ha-dominion-energy/issues",
+  "loggers": [
+    "dompower"
+  ],
+  "requirements": [
+    "dompower==0.2.2"
+  ],
+  "version": "0.2.0"
+}

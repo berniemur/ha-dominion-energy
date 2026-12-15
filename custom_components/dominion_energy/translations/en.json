@@ -1,0 +1,103 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Dominion Energy",
+        "description": "Use the same email and password you use on dominionenergy.com. Your password is only used to sign in and is not saved.",
+        "data": {
+          "username": "Email or username",
+          "password": "Password"
+        }
+      },
+      "tfa_target": {
+        "title": "Verification code",
+        "description": "Dominion will send a one-time code. Where should it go?",
+        "data": {
+          "target": "Send the code to"
+        }
+      },
+      "tfa_code": {
+        "title": "Enter the code",
+        "description": "Enter the code Dominion sent to {target}. It expires after about 5 minutes.",
+        "data": {
+          "code": "Verification code"
+        }
+      },
+      "account": {
+        "title": "Choose an account",
+        "data": {
+          "account": "Account"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password is incorrect.",
+      "invalid_code": "That code didn't work. Check it and try again.",
+      "cannot_connect": "Couldn't reach Dominion Energy. Try again in a few minutes.",
+      "no_tfa_targets": "Dominion didn't offer anywhere to send a code. Sign in on dominionenergy.com once and check your account's contact details.",
+      "unknown": "Something unexpected went wrong. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This Dominion account is already set up.",
+      "code_expired": "The code expired. Start again to get a new one.",
+      "no_accounts": "No active electric accounts with a meter were found.",
+      "cannot_read_accounts": "Signed in, but couldn't read your accounts. Try again later.",
+      "reauth_successful": "Signed in again successfully."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_bill_charges": {
+        "name": "Last bill amount"
+      },
+      "last_bill_usage": {
+        "name": "Last bill usage"
+      },
+      "current_period_usage": {
+        "name": "Current billing period usage"
+      },
+      "effective_rate": {
+        "name": "Effective rate"
+      },
+      "current_period_end": {
+        "name": "Current billing period ends"
+      },
+      "latest_usage_data": {
+        "name": "Latest usage data"
+      },
+      "rate_plan": {
+        "name": "Rate plan"
+      },
+      "tou_period": {
+        "name": "Price period"
+      },
+      "tou_price": {
+        "name": "Current price"
+      },
+      "tou_next_change": {
+        "name": "Next price change"
+      }
+    },
+    "binary_sensor": {
+      "tou_on_peak": {
+        "name": "On-peak"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Off-Peak Plan prices",
+        "description": "Only used if your account is on Dominion's Off-Peak Plan. Prices are in dollars per kWh. Dominion posts current prices at dominionenergy.com/virginia/rates-and-tariffs/off-peak-plan. Summer is May to September; winter is October to April.",
+        "data": {
+          "summer_on_peak": "Summer on-peak",
+          "summer_off_peak": "Summer off-peak",
+          "summer_super_off_peak": "Summer super off-peak",
+          "winter_on_peak": "Winter on-peak",
+          "winter_off_peak": "Winter off-peak",
+          "winter_super_off_peak": "Winter super off-peak"
+        }
+      }
+    }
+  }
+}
