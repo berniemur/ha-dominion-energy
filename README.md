@@ -1,4 +1,4 @@
-<img src="custom_components/dominion_energy/brand/icon.png" alt="Dominion Energy (Unofficial) icon" width="96" align="right">
+<img src="https://raw.githubusercontent.com/berniemur/ha-dominion-energy/main/custom_components/dominion_energy/brand/icon.png" alt="Dominion Energy (Unofficial) icon" width="96" align="right">
 
 # Dominion Energy (Unofficial) for Home Assistant
 
@@ -12,6 +12,21 @@ Brings your **Dominion Energy Virginia / North Carolina** electricity usage and 
 - **Cost that matches your bill.** Each hour of your most recent billing period is priced so the period adds up exactly to the amount Dominion billed. Hours since then are estimated at the same rate and corrected when the next bill arrives.
 - **Bill sensors:** last bill amount (with its billing period), last bill usage, usage so far this billing period, effective rate ($/kWh), billing period end date, rate plan, and the time of the latest usage data.
 - **Off-Peak Plan sensors** (only for accounts on Dominion's time-of-use [Off-Peak Plan](https://www.dominionenergy.com/virginia/rates-and-tariffs/off-peak-plan)): see below.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/berniemur/ha-dominion-energy/main/docs/images/energy-dashboard.jpg" alt="Home Assistant Energy dashboard showing a week of Dominion Energy usage and cost" width="320"><br>
+      <sub><b>Energy dashboard:</b> daily usage and bill-matched cost</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/berniemur/ha-dominion-energy/main/docs/images/dashboard-sensors.jpg" alt="Dashboard cards showing yesterday's and this month's usage, last bill, billing period usage, rate, rate plan and a 30-day usage chart" width="320"><br>
+      <sub><b>Bill sensors on a dashboard:</b> last bill, billing period, rate and daily use</sub>
+    </td>
+  </tr>
+</table>
 
 ## Requirements
 
@@ -100,4 +115,4 @@ Built on [`dompower`](https://pypi.org/project/dompower/), which does the work o
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/berniemur/ha-dominion-energy/blob/main/LICENSE).
